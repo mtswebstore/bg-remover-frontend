@@ -6,7 +6,35 @@
 
 @layer base {
   :root {
+    color-scheme: light;
+
+    /* Light palette (default — no saved preference) */
+    --color-base: 247 247 248;
+    --color-base-panel: 255 255 255;
+    --color-base-raised: 237 237 240;
+    --color-line: 10 10 13;
+    --color-line-opacity: 0.1;
+    --color-ink: 19 19 24;
+    --color-ink-dim: 85 85 95;
+    --color-ink-faint: 138 138 148;
+    --color-checker-a: 228 228 232;
+    --color-checker-b: 247 247 248;
+  }
+
+  .dark {
     color-scheme: dark;
+
+    /* Dark palette (original) */
+    --color-base: 10 10 13;
+    --color-base-panel: 19 19 24;
+    --color-base-raised: 26 26 33;
+    --color-line: 255 255 255;
+    --color-line-opacity: 0.08;
+    --color-ink: 242 242 241;
+    --color-ink-dim: 163 163 172;
+    --color-ink-faint: 107 107 118;
+    --color-checker-a: 38 38 46;
+    --color-checker-b: 26 26 31;
   }
 
   html {
@@ -74,12 +102,13 @@
 
   /* Checkerboard pattern used to preview transparent PNG output */
   .checkerboard {
-    background-image: linear-gradient(45deg, #26262e 25%, transparent 25%),
-      linear-gradient(-45deg, #26262e 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #26262e 75%),
-      linear-gradient(-45deg, transparent 75%, #26262e 75%);
+    background-image: linear-gradient(45deg, rgb(var(--color-checker-a)) 25%, transparent 25%),
+      linear-gradient(-45deg, rgb(var(--color-checker-a)) 25%, transparent 25%),
+      linear-gradient(45deg, transparent 75%, rgb(var(--color-checker-a)) 75%),
+      linear-gradient(-45deg, transparent 75%, rgb(var(--color-checker-a)) 75%);
     background-size: 20px 20px;
     background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
-    background-color: #1a1a1f;
+    background-color: rgb(var(--color-checker-b));
   }
 }
 

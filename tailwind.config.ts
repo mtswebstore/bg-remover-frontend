@@ -18,22 +18,22 @@ export default {
     extend: {
       colors: {
         base: {
-          DEFAULT: '#0A0A0D', // page background
-          panel: '#131318', // card / glass panel base
-          raised: '#1A1A21', // slightly raised surface
+          DEFAULT: 'rgb(var(--color-base) / <alpha-value>)', // page background
+          panel: 'rgb(var(--color-base-panel) / <alpha-value>)', // card / glass panel base
+          raised: 'rgb(var(--color-base-raised) / <alpha-value>)', // slightly raised surface
         },
         brand: {
-          // From the MTS logo mark
+          // From the MTS logo mark — theme-constant, not variable-backed
           indigo: '#1E2A9E',
           indigoDeep: '#141C6E',
           sky: '#6FCBFA',
           skySoft: '#A9E2FC',
         },
-        line: 'rgba(255,255,255,0.08)', // hairline / glass borders
+        line: 'rgb(var(--color-line) / var(--color-line-opacity))', // hairline / glass borders
         ink: {
-          DEFAULT: '#F2F2F1',
-          dim: '#A3A3AC',
-          faint: '#6B6B76',
+          DEFAULT: 'rgb(var(--color-ink) / <alpha-value>)',
+          dim: 'rgb(var(--color-ink-dim) / <alpha-value>)',
+          faint: 'rgb(var(--color-ink-faint) / <alpha-value>)',
         },
         warn: '#E8B87A',
         danger: '#E8697A',
