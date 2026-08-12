@@ -49,7 +49,7 @@ export default function App() {
       <footer className="section-shell pt-0">
         <div className="glass flex flex-col items-center justify-between gap-4 rounded-xl2 px-6 py-6 text-sm text-ink-faint sm:flex-row">
           <p>© {new Date().getFullYear()} MTS. Free and open source.</p>
-          <p className="font-mono text-xs">Built with rembg</p>
+          <p className="font-mono text-xs">Mutual Technology Services (Pvt) Ltd</p>
         </div>
       </footer>
     </>
